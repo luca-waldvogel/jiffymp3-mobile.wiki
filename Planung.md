@@ -74,8 +74,9 @@ Ich habe mich für folgende Komponenten entschieden:
 
 * Die Mobile App soll als Hybrid (Cross-Platform) in React Native mit Expo entwickelt werden.
 * Das Login und die Registrierung laufen über Firebase.
-* Die Konvertierung läuft über eine API die in Python aufgesetzt wird und für die Konvertierung yt_dlp verwendet.
-* Das Frontend ruft diese API mit dem YouTube Link auf und erhält eine Erfolgsmeldung mit dem Download Link oder einer Information, wo das Video in Firebase gespeichert wurde, um es anschliessend zu fetchen.
+* ~~Die Konvertierung läuft über eine API die in Python aufgesetzt wird und für die Konvertierung yt_dlp verwendet.~~
+* UPDATE: Die Konvertierung wird direkt in TypeScript mit yt-dlp als child_process gemacht, da die Einbindung von einer Python API mehr Aufwand als Vorteile bringt/18.01.2026
+* Das Frontend ruft diese ~~API~~ Funktion mit dem YouTube Link auf und erhält eine Erfolgsmeldung mit dem Download Link oder einer Information, wo das Video in Firebase gespeichert wurde, um es anschliessend zu fetchen.
 
 ### B. Beschreibung Komponenten
 
